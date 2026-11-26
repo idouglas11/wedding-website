@@ -18,7 +18,7 @@ export default function Details() {
             <div className="space-y-4 font-light text-sm tracking-widest text-white/80">
               <p>4:00 PM — Arrivals</p>
               <p>4:30 PM — Ceremony</p>
-              <p className="opacity-50 italic">Reception to follow</p>
+              <p className="opacity-50 italic">Reception, dinner & dancing to follow</p>
             </div>
             <div className="mt-8 pt-6 border-t border-white/5 w-full">
               <span className="text-[9px] uppercase tracking-[0.2em] opacity-30 text-white italic">Auckland (NZT)</span>
