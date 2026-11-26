@@ -11,7 +11,7 @@ const ACCOUNTS = {
     fields: [
       { label: 'Account Name', value: 'Isobel Douglas', copy: true },
       { label: 'Sort Code', value: '04-00-03', copy: true },
-      { label: 'Account Number', value: '76624595', copy: true },
+      { label: 'Account Number', value: '76624594', copy: true },
     ],
   },
 }
